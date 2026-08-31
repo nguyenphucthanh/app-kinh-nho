@@ -1,9 +1,16 @@
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { useLocation, useNavigate } from '@tanstack/react-router'
-import { BabyIcon, BookOpen, FlowerIcon, SparklesIcon } from 'lucide-react'
+import { Link, useLocation, useNavigate } from '@tanstack/react-router'
+import {
+  BabyIcon,
+  BookOpen,
+  FlowerIcon,
+  LinkIcon,
+  SparklesIcon,
+} from 'lucide-react'
 import type { FC, PropsWithChildren } from 'react'
 
 import { ConfigDialog } from './config-dialog'
+import { Button } from '../ui/button'
 
 export const Layout: FC<PropsWithChildren> = ({ children }) => {
   const pathname = useLocation({
@@ -17,7 +24,18 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground relative">
-      <header className="fixed top-0 left-0 w-full z-10 p-4 flex flex-row justify-end">
+      <header className="fixed top-0 left-0 w-full z-10 p-4 flex flex-row justify-end bg-linear-180 from-background to-background/0">
+        <Button
+          nativeButton={false}
+          variant="ghost"
+
+          render={(props) => (
+            <Link to="/external-links" {...props}>
+              <LinkIcon className="size-6" />
+              Các liên kết
+            </Link>
+          )}
+        ></Button>
         <ConfigDialog />
       </header>
       {children}

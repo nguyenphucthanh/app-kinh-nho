@@ -19,11 +19,9 @@ export const PrayerCard: FC<
 
   const backdropBlur = useTransform(
     intersectionRatio,
-    [0.5, 0.8],
-    ['blur(16px)', 'blur(0px)'],
+    [0.5, 1],
+    ['blur(0px)', 'blur(4px)'],
   )
-
-  const backgroundOpacity = useTransform(intersectionRatio, [0.7, 1], [1, 0.75])
 
   useEffect(() => {
     const element = containerRef.current
@@ -50,13 +48,13 @@ export const PrayerCard: FC<
           className="absolute inset-0 -z-10 bg-cover bg-center"
           style={{
             backgroundImage: `url(${backgroundImage})`,
-            opacity: backgroundOpacity,
+            // opacity: backgroundOpacity,
           }}
         />
       )}
       <motion.div
         data-card-content
-        className="z-1 min-h-screen flex flex-col items-stretch justify-center gap-4 p-8 font-serif pt-28 pb-56 bg-amber-50/85 dark:bg-olive-950/85"
+        className="z-1 min-h-screen flex flex-col items-stretch justify-center gap-4 p-8 font-serif pt-28 pb-56 bg-amber-50/80 dark:bg-olive-950/85"
         style={{
           backdropFilter: backdropBlur,
           WebkitBackdropFilter: backdropBlur,
@@ -65,7 +63,7 @@ export const PrayerCard: FC<
         <h3 className="font-semibold font-heading uppercase text-xl italic text-amber-700 dark:text-amber-300 text-center">
           {title}
         </h3>
-        <div className="text-justify prose dark:prose-strong:text-white prose-strong:font-bold dark:text-white ">
+        <div className="text-justify prose dark:prose-strong:text-white dark:prose-headings:text-white prose-strong:font-bold dark:text-white ">
           {children}
         </div>
       </motion.div>
