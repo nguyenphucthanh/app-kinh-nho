@@ -19,6 +19,7 @@ export default [
       'prettier.config.js',
       'src/components/ui/**',
       '.output/**',
+      '.vercel/**',
       'dev-dist/**',
     ],
   },
