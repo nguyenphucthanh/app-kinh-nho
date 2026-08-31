@@ -51,6 +51,10 @@ export const Route = createRootRoute({
         href: '/favicon-16x16.png',
         sizes: '16x16',
       },
+      {
+        rel: 'manifest',
+        href: '/site.webmanifest',
+      },
     ],
   }),
   shellComponent: RootDocument,
@@ -87,8 +91,17 @@ function RootDocument({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const meta = document.querySelector('meta[name="theme-color"]')
-    meta?.setAttribute('content', resolvedTheme === 'dark' ? '#0c0c09' : '#ffffff')
+    meta?.setAttribute(
+      'content',
+      resolvedTheme === 'dark' ? '#0c0c09' : '#ffffff',
+    )
   }, [resolvedTheme])
+
+  useEffect(() => {
+    import('virtual:pwa-register').then(({ registerSW }) => {
+      registerSW({ immediate: true })
+    })
+  }, [])
 
   return (
     <html

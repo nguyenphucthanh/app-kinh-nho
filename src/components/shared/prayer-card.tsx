@@ -56,7 +56,7 @@ export const PrayerCard: FC<
       )}
       <motion.div
         data-card-content
-        className="z-1 min-h-screen flex flex-col items-stretch justify-center gap-4 p-8 font-serif pt-28 pb-56 bg-amber-50/85 dark:bg-amber-950/85"
+        className="z-1 min-h-screen flex flex-col items-stretch justify-center gap-4 p-8 font-serif pt-28 pb-56 bg-amber-50/85 dark:bg-olive-950/85"
         style={{
           backdropFilter: backdropBlur,
           WebkitBackdropFilter: backdropBlur,
