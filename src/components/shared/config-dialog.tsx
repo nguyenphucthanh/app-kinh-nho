@@ -20,8 +20,8 @@ import { useSelector } from '@tanstack/react-store'
 import { MoonIcon, SettingsIcon, SunIcon, SunMoonIcon } from 'lucide-react'
 import type { FC } from 'react'
 
-import { store } from './store'
 import { Toggle } from '../ui/toggle'
+import { store } from './store'
 
 export const ConfigDialog: FC = () => {
   const theme = useSelector(store, (state) => state.theme)

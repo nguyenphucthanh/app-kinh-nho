@@ -1,7 +1,8 @@
-import type { FC, PropsWithChildren } from 'react'
-import { store } from './store'
-import { useSelector } from '@tanstack/react-store'
 import { cn } from '#/lib/utils'
+import { useSelector } from '@tanstack/react-store'
+import type { FC, PropsWithChildren } from 'react'
+
+import { store } from './store'
 
 export const Scroller: FC<PropsWithChildren> = ({ children }) => {
   const snapping = useSelector(store, (state) => state.snapping)

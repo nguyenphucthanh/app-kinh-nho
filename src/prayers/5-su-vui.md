@@ -1,14 +1,14 @@
-*Thứ nhất:*
+_Thứ nhất:_
 Thiên Thần truyền tin cho Đức Bà chịu thai, ta hãy xin cho được ở khiêm nhường.
 
-*Thứ hai:* 
+_Thứ hai:_
 Đức Bà đi viếng bà thánh Isave, ta hãy xin cho được lòng yêu người.
 
-*Thứ ba:* 
+_Thứ ba:_
 Đức Bà sinh Đức Chúa Giêsu nơi hang đá, ta hãy xin cho được lòng khó khăn.
 
-*Thứ bốn:* 
+_Thứ bốn:_
 Đức Bà dâng Đức Chúa Giêsu trong trong đền thánh, ta hãy xin cho được vâng lời chịu lụy.
 
-*Thứ năm:* 
+_Thứ năm:_
 Đức Bà tìm được Đức Chúa Giêsu trong đền thánh, ta hãy xin cho được giữ nghĩa cùng Chúa luôn.

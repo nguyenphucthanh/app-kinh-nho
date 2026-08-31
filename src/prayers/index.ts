@@ -1,4 +1,8 @@
 import baCauLay from './3-cau-lay.md?raw'
+import namSuMung from './5-su-mung.md?raw'
+import namSuSang from './5-su-sang.md?raw'
+import namSuThuong from './5-su-thuong.md?raw'
+import namSuVui from './5-su-vui.md?raw'
 import muoiDieuLuatTNTT from './10-dieu-luat-tntt.md?raw'
 import kinhCaiToi7Moi from './cai-toi-7-moi.md?raw'
 import cauNguyenChoBenhNhan from './cau-nguyen-cho-benh-nhan.md?raw'
@@ -36,10 +40,6 @@ import loiNguyenSauBuaAn from './loi-nguyen-sau-bua-an.md?raw'
 import loiNguyenTruocBuaAn from './loi-nguyen-truoc-bua-an.md?raw'
 import loiNguyenTruocKhiDiNgu from './loi-nguyen-truoc-khi-di-ngu.md?raw'
 import kinhPhucThat8Moi from './phuc-that-8-moi.md?raw'
-import namSuVui from './5-su-vui.md?raw'
-import namSuSang from './5-su-sang.md?raw'
-import namSuThuong from './5-su-thuong.md?raw'
-import namSuMung from './5-su-mung.md?raw'
 
 type PrayerCardInfo = {
   title: string
@@ -250,7 +250,7 @@ export const Rosaries: Array<PrayerCardInfo> = [
   {
     title: 'Mầu Nhiệm Vui',
     content: namSuVui,
-    background: 'nativity-web.jpg'
+    background: 'nativity-web.jpg',
   },
   {
     title: 'Mầu Nhiệm Sáng',
@@ -260,11 +260,11 @@ export const Rosaries: Array<PrayerCardInfo> = [
   {
     title: 'Mầu Nhiệm Thương',
     content: namSuThuong,
-    background: 'christ-on-the-cross.jpg'
+    background: 'christ-on-the-cross.jpg',
   },
   {
     title: 'Mầu Nhiệm Mừng',
     content: namSuMung,
-    background: 'resurrection.jpg'
+    background: 'resurrection.jpg',
   },
 ]

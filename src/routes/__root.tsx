@@ -46,7 +46,7 @@ export const Route = createRootRoute({
         type: 'image/png',
         href: '/favicon-16x16.png',
         sizes: '16x16',
-      }
+      },
     ],
   }),
   shellComponent: RootDocument,
