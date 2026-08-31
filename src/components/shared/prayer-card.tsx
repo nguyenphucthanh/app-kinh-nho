@@ -23,8 +23,15 @@ export const PrayerCard: FC<
         data-card-content
         className="z-1 font-serif min-h-screen flex flex-col justify-end"
       >
-        <div className="mt-[40vh] min-h-[70vh] bg-amber-50 dark:bg-olive-900 flex flex-col items-stretch gap-4 p-8 pt-12 pb-36 relative">
-          <div className="absolute left-0 right-0 h-10 -top-10 bg-linear-180 from-transparent to-amber-50 dark:to-olive-900"></div>
+        <div
+          className={cn(
+            'bg-amber-50 dark:bg-olive-900 flex flex-col items-stretch gap-4 p-8 pt-12 pb-36 relative',
+            backgroundImage ? 'mt-[40vh] min-h-[70vh]' : 'min-h-screen',
+          )}
+        >
+          {backgroundImage && (
+            <div className="absolute left-0 right-0 h-10 -top-10 bg-linear-180 from-transparent to-amber-50 dark:to-olive-900"></div>
+          )}
           <h3 className="font-semibold font-heading uppercase text-xl italic text-amber-700 dark:text-amber-300 text-center">
             {title}
           </h3>

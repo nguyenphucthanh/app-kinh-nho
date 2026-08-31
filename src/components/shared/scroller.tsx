@@ -10,7 +10,7 @@ export const Scroller: FC<PropsWithChildren> = ({ children }) => {
     <div
       className={cn(
         'h-screen bg-amber-950 snap-y scroll-smooth overflow-x-hidden overflow-y-scroll scroll-fade',
-        snapping ? 'snap-mandatory' : 'snap-none',
+        snapping ? 'snap-proximity' : 'snap-none',
       )}
     >
       {children}
