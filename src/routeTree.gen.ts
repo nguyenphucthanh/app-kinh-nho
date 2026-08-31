@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as PrayersRouteImport } from './routes/prayers'
+import { Route as RosariesRouteImport } from './routes/rosaries'
 import { Route as VeymRouteImport } from './routes/veym'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const PrayersRoute = PrayersRouteImport.update({
   path: '/prayers',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RosariesRoute = RosariesRouteImport.update({
+  id: '/rosaries',
+  path: '/rosaries',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const VeymRoute = VeymRouteImport.update({
   id: '/veym',
   path: '/veym',
@@ -32,30 +38,34 @@ const VeymRoute = VeymRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/prayers': typeof PrayersRoute
+  '/rosaries': typeof RosariesRoute
   '/veym': typeof VeymRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/prayers': typeof PrayersRoute
+  '/rosaries': typeof RosariesRoute
   '/veym': typeof VeymRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/prayers': typeof PrayersRoute
+  '/rosaries': typeof RosariesRoute
   '/veym': typeof VeymRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/prayers' | '/veym'
+  fullPaths: '/' | '/prayers' | '/rosaries' | '/veym'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/prayers' | '/veym'
-  id: '__root__' | '/' | '/prayers' | '/veym'
+  to: '/' | '/prayers' | '/rosaries' | '/veym'
+  id: '__root__' | '/' | '/prayers' | '/rosaries' | '/veym'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   PrayersRoute: typeof PrayersRoute
+  RosariesRoute: typeof RosariesRoute
   VeymRoute: typeof VeymRoute
 }
 
@@ -75,6 +85,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrayersRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/rosaries': {
+      id: '/rosaries'
+      path: '/rosaries'
+      fullPath: '/rosaries'
+      preLoaderRoute: typeof RosariesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/veym': {
       id: '/veym'
       path: '/veym'
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   PrayersRoute: PrayersRoute,
+  RosariesRoute: RosariesRoute,
   VeymRoute: VeymRoute,
 }
 export const routeTree = rootRouteImport

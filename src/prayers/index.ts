@@ -36,6 +36,10 @@ import loiNguyenSauBuaAn from './loi-nguyen-sau-bua-an.md?raw'
 import loiNguyenTruocBuaAn from './loi-nguyen-truoc-bua-an.md?raw'
 import loiNguyenTruocKhiDiNgu from './loi-nguyen-truoc-khi-di-ngu.md?raw'
 import kinhPhucThat8Moi from './phuc-that-8-moi.md?raw'
+import namSuVui from './5-su-vui.md?raw'
+import namSuSang from './5-su-sang.md?raw'
+import namSuThuong from './5-su-thuong.md?raw'
+import namSuMung from './5-su-mung.md?raw'
 
 type PrayerCardInfo = {
   title: string
@@ -239,5 +243,28 @@ export const VEYM: Array<PrayerCardInfo> = [
     title: '10 Điều Luật Thiếu Nhi Thánh Thể',
     content: muoiDieuLuatTNTT,
     background: 'tntt-web.jpg',
+  },
+]
+
+export const Rosaries: Array<PrayerCardInfo> = [
+  {
+    title: 'Mầu Nhiệm Vui',
+    content: namSuVui,
+    background: 'nativity-web.jpg'
+  },
+  {
+    title: 'Mầu Nhiệm Sáng',
+    content: namSuSang,
+    background: 'jesussermon-web.jpg',
+  },
+  {
+    title: 'Mầu Nhiệm Thương',
+    content: namSuThuong,
+    background: 'christ-on-the-cross.jpg'
+  },
+  {
+    title: 'Mầu Nhiệm Mừng',
+    content: namSuMung,
+    background: 'resurrection.jpg'
   },
 ]

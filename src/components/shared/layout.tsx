@@ -1,6 +1,6 @@
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { useLocation, useNavigate } from '@tanstack/react-router'
-import { BabyIcon, BookOpen, FlowerIcon } from 'lucide-react'
+import { BabyIcon, BookOpen, FlowerIcon, SparklesIcon } from 'lucide-react'
 import type { FC, PropsWithChildren } from 'react'
 
 import { ConfigDialog } from './config-dialog'
@@ -29,15 +29,19 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
           className="m-4 grow items-stretch min-h-fit"
         >
           <TabsList className="min-h-16.5 h-fit rounded-xl shadow-lg w-full *:data-[slot=tabs-trigger]:flex *:data-[slot=tabs-trigger]:flex-col *:data-[slot=tabs-trigger]:items-center *:data-[slot=tabs-trigger]:justify-center *:data-[slot=tabs-trigger]:gap-1 *:data-[slot=tabs-trigger]:rounded-lg *:data-[slot=tabs-trigger]:h-fit *:data-active:shadow-lg *:data-active:text-amber-700 dark:*:data-active:text-amber-400">
-            <TabsTrigger value="/">
+            <TabsTrigger value="/" className="text-xs">
               <BookOpen className="size-6" />
               Kinh nguyện
             </TabsTrigger>
-            <TabsTrigger value="/prayers">
+            <TabsTrigger value="/rosaries" className="text-xs">
               <FlowerIcon className="size-6" />
+              Mân côi
+            </TabsTrigger>
+            <TabsTrigger value="/prayers" className="text-xs">
+              <SparklesIcon className="size-6" />
               Lời nguyện
             </TabsTrigger>
-            <TabsTrigger value="/veym">
+            <TabsTrigger value="/veym" className="text-xs">
               <BabyIcon className="size-6" />
               TNTT
             </TabsTrigger>
