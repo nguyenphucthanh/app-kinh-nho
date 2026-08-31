@@ -24,6 +24,10 @@ export const Route = createRootRoute({
       {
         title: 'App Kinh Nhỏ',
       },
+      {
+        name: 'theme-color',
+        content: '#ffffff',
+      },
     ],
     links: [
       {
@@ -81,6 +85,11 @@ function RootDocument({ children }: { children: ReactNode }) {
   const fontSize = useSelector(store, (state) => state.fontSize)
   const resolvedTheme = useResolvedTheme(theme)
 
+  useEffect(() => {
+    const meta = document.querySelector('meta[name="theme-color"]')
+    meta?.setAttribute('content', resolvedTheme === 'dark' ? '#0c0c09' : '#ffffff')
+  }, [resolvedTheme])
+
   return (
     <html
       lang="en"
@@ -90,7 +99,7 @@ function RootDocument({ children }: { children: ReactNode }) {
       <head>
         <HeadContent />
       </head>
-      <body>
+      <body className="bg-white dark:bg-background">
         <StoreProvider>
           <TooltipProvider>
             <Layout>{children}</Layout>
