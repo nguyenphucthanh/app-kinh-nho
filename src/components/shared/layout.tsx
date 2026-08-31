@@ -21,17 +21,17 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
         <ConfigDialog />
       </header>
       {children}
-      <div className="fixed bottom-0 left-0 w-full flex flex-row">
+      <div className="fixed bottom-0 left-0 w-full flex flex-row p-4">
         <Tabs
           defaultValue={pathname || '/'}
           value={pathname || '/'}
           onValueChange={onChangeTab}
-          className="m-4 grow items-stretch min-h-fit"
+          className="grow items-stretch min-h-fit"
         >
           <TabsList className="min-h-16.5 h-fit rounded-xl shadow-lg w-full *:data-[slot=tabs-trigger]:flex *:data-[slot=tabs-trigger]:flex-col *:data-[slot=tabs-trigger]:items-center *:data-[slot=tabs-trigger]:justify-center *:data-[slot=tabs-trigger]:gap-1 *:data-[slot=tabs-trigger]:rounded-lg *:data-[slot=tabs-trigger]:h-fit *:data-active:shadow-lg *:data-active:text-amber-700 dark:*:data-active:text-amber-400">
             <TabsTrigger value="/" className="text-xs">
               <BookOpen className="size-6" />
-              Kinh nguyện
+              Kinh
             </TabsTrigger>
             <TabsTrigger value="/rosaries" className="text-xs">
               <FlowerIcon className="size-6" />
