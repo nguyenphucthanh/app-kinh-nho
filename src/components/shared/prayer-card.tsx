@@ -13,7 +13,7 @@ export const PrayerCard: FC<
     <div className={cn('relative overflow-hidden', className)} {...props}>
       {backgroundImage && (
         <div
-          className="absolute top-0 left-0 right-0 h-[40vh] -z-10 bg-cover bg-top"
+          className="absolute top-0 left-0 right-0 h-[40vh] bg-cover bg-top"
           style={{
             backgroundImage: `url(${backgroundImage})`,
           }}
@@ -21,12 +21,12 @@ export const PrayerCard: FC<
       )}
       <div
         data-card-content
-        className="z-1 font-serif min-h-screen flex flex-col justify-end"
+        className="z-1 font-serif min-h-dvh flex flex-col justify-end"
       >
         <div
           className={cn(
-            'bg-amber-50 dark:bg-olive-900 flex flex-col items-stretch gap-4 p-8 pt-12 pb-36 relative',
-            backgroundImage ? 'mt-[40vh] min-h-[70vh]' : 'min-h-screen',
+            'bg-amber-50 dark:bg-olive-900 flex flex-col items-stretch gap-4 p-8 pt-12 pb-[30dvh] relative',
+            backgroundImage ? 'mt-[40vh] min-h-[70dhv]' : 'min-h-dvh pt-20',
           )}
         >
           {backgroundImage && (

@@ -9,9 +9,10 @@ export const Scroller: FC<PropsWithChildren> = ({ children }) => {
   return (
     <div
       className={cn(
-        'h-screen bg-amber-950 snap-y scroll-smooth overflow-x-hidden overflow-y-scroll scroll-fade',
-        snapping ? 'snap-proximity' : 'snap-none',
+        'h-dvh bg-amber-950 snap-y scroll-smooth overflow-x-hidden overflow-y-scroll overscroll-y-contain',
+        snapping ? 'snap-mandatory' : 'snap-none',
       )}
+      style={{ WebkitOverflowScrolling: 'touch' }}
     >
       {children}
     </div>

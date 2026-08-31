@@ -9,8 +9,8 @@ import {
 } from 'lucide-react'
 import type { FC, PropsWithChildren } from 'react'
 
-import { ConfigDialog } from './config-dialog'
 import { Button } from '../ui/button'
+import { ConfigDialog } from './config-dialog'
 
 export const Layout: FC<PropsWithChildren> = ({ children }) => {
   const pathname = useLocation({
@@ -24,7 +24,7 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground relative">
-      <header className="fixed top-0 left-0 w-full z-10 p-4 flex flex-row justify-end bg-linear-180 via-80% from-background/80 via-background/50 to-background/0">
+      <header className="fixed top-0 left-0 w-full z-10 py-2 p-4 flex flex-row justify-end bg-background/50 backdrop-blur">
         <Button
           nativeButton={false}
           variant="ghost"
