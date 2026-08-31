@@ -6,6 +6,11 @@ import { nitro } from 'nitro/vite'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
+const isVercel = Boolean(
+  process.env.VERCEL || process.env.NITRO_PRESET === 'vercel',
+)
+const pwaOutDir = isVercel ? '.vercel/output/static' : '.output/public'
+
 const config = defineConfig({
   resolve: { tsconfigPaths: true },
   plugins: [
@@ -19,7 +24,7 @@ const config = defineConfig({
     nitro(),
     viteReact(),
     VitePWA({
-      outDir: '.output/public',
+      outDir: pwaOutDir,
       registerType: 'autoUpdate',
       injectRegister: false,
       manifestFilename: 'site.webmanifest',
