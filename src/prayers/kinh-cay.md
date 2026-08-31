@@ -1,0 +1,1 @@
+Lạy Chúa, con trông cậy vững vàng vì công nghiệp Đức Chúa Giêsu, thì Chúa sẽ ban ơn cho con giữ đạo nên ở đời này, cho ngày sau được lên thiêng đàng xem thấy mặt Đức Chúa Trời hưởng phước đời đời, vì Chúa là Đấng phép tắc và lòng lành vô cùng đã phán hứa sự ấy chẳng có lẽ nào sai được. Amen.

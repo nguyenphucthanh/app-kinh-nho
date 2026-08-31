@@ -1,0 +1,49 @@
+import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { useLocation, useNavigate } from '@tanstack/react-router'
+import { BabyIcon, BookOpen, FlowerIcon } from 'lucide-react'
+import type { FC, PropsWithChildren } from 'react'
+
+import { ConfigDialog } from './config-dialog'
+
+export const Layout: FC<PropsWithChildren> = ({ children }) => {
+  const pathname = useLocation({
+    select: (state) => state.pathname,
+  })
+  const navigate = useNavigate()
+
+  const onChangeTab = (value: string) => {
+    navigate({ to: value === '/' ? '/' : value })
+  }
+
+  return (
+    <div className="flex min-h-screen flex-col bg-background text-foreground relative">
+      <header className="fixed top-0 left-0 w-full z-10 p-4 flex flex-row justify-end">
+        <ConfigDialog />
+      </header>
+      {children}
+      <div className="fixed bottom-0 left-0 w-full flex flex-row">
+        <Tabs
+          defaultValue={pathname || '/'}
+          value={pathname || '/'}
+          onValueChange={onChangeTab}
+          className="m-4 grow items-stretch min-h-fit"
+        >
+          <TabsList className="min-h-16.5 h-fit rounded-xl shadow-lg w-full *:data-[slot=tabs-trigger]:flex *:data-[slot=tabs-trigger]:flex-col *:data-[slot=tabs-trigger]:items-center *:data-[slot=tabs-trigger]:justify-center *:data-[slot=tabs-trigger]:gap-1 *:data-[slot=tabs-trigger]:rounded-lg *:data-[slot=tabs-trigger]:h-fit *:data-active:shadow-lg *:data-active:text-amber-700 dark:*:data-active:text-amber-400">
+            <TabsTrigger value="/">
+              <BookOpen className="size-6" />
+              Kinh nguyện
+            </TabsTrigger>
+            <TabsTrigger value="/prayers">
+              <FlowerIcon className="size-6" />
+              Lời nguyện
+            </TabsTrigger>
+            <TabsTrigger value="/veym">
+              <BabyIcon className="size-6" />
+              TNTT
+            </TabsTrigger>
+          </TabsList>
+        </Tabs>
+      </div>
+    </div>
+  )
+}

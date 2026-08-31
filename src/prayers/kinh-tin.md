@@ -1,0 +1,1 @@
+Lạy Chúa, con tin thật có một Đức Chúa Trời là Đấng thưởng phạt vô cùng, con lại tin thật Đức Chúa Trời có ba Ngôi mà Ngôi Thứ Hai đã xuống thế làm Người, chịu nạn chịu chết mà chuộc tội cho thiên hạ. Bấy nhiêu điều ấy cùng các điều Hội Thánh dạy, thì con tin vững vàng vì Chúa là Đấng thông minh và chân thật vô cùng đã phán truyền cho Hội Thánh. Amen.

@@ -1,0 +1,1 @@
+Tôi thú nhận cùng Thiên Chúa toàn năng và cùng anh chị em: Tôi đã phạm tội nhiều trong tư tưởng, lời nói, việc làm và những điều thiếu sót; lỗi tại tôi, lỗi tại tôi, lỗi tại tôi mọi đàng. Vì vậy tôi xin Đức Bà Maria trọn đời đồng trinh, các Thiên Thần, các Thánh và anh chị em khẩn cầu cho tôi trước tòa Thiên Chúa, Chúa chúng ta. Amen.

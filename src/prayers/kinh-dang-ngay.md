@@ -1,0 +1,1 @@
+Lạy Trái Tim Cực Thánh Đức Chúa Giêsu, con nhờ Trái Tim Cực Sạch Đức Bà Maria, mà dâng cho Trái Tim Chúa mọi lời con cầu xin, mọi việc con làm, mọi sự khó con chịu trong ngày hôm nay, cho được đền vì tội lỗi con và cầu nguyện theo ý Chúa. Khi dâng mình tế lễ trên bàn thờ, con lại dâng các sự ấy cho Trái Tim Chúa, có ý cầu nguyện cách riêng theo ý Đức Giáo Hoàng. Amen.

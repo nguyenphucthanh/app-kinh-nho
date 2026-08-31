@@ -1,0 +1,1 @@
+Lạy Chúa, con phó dâng linh hồn và xác con ở trong tay Chúa. Chúa đã phù hộ con ban ngày, thì xin Chúa cũng gìn giữ con ban đêm, kẻo sa phạm tội gì mất lòng Chúa, hay là chết tươi ăn năn tội chẳng kịp. Chớ gì sống chết con được giữ một lòng kính mến Chúa luôn. Amen
