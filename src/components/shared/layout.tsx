@@ -40,7 +40,7 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
         <ConfigDialog />
       </header>
       {children}
-      <div className="fixed bottom-0 left-0 w-full flex flex-row p-4">
+      <div className="fixed bottom-0 left-0 w-full flex flex-row p-4 z-10">
         <Tabs
           defaultValue={pathname || '/'}
           value={pathname || '/'}
