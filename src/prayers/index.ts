@@ -101,7 +101,7 @@ export const KinhNguyen: Array<PrayerCardInfo> = [
   {
     title: 'Kinh Cáo Mình',
     content: kinhCaoMinh,
-    background: 'TheTearsofStPeterAfterJusepedeRibera17thCentury-web.jpg',
+    background: 'the-confiteor-web.jpg',
   },
   {
     title: 'Kinh Ăn Năn Tội',

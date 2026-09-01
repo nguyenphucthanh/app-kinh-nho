@@ -25,12 +25,12 @@ export const PrayerCard: FC<
       >
         <div
           className={cn(
-            'bg-amber-50 dark:bg-olive-900 flex flex-col items-stretch gap-4 p-8 pt-12 pb-[30dvh] relative',
+            'bg-amber-50 dark:bg-olive-800 flex flex-col items-stretch gap-4 p-8 pt-12 pb-[30dvh] relative',
             backgroundImage ? 'mt-[40vh] min-h-[70dvh]' : 'min-h-dvh pt-20',
           )}
         >
           {backgroundImage && (
-            <div className="absolute left-0 right-0 h-10 -top-10 bg-linear-180 from-transparent to-amber-50 dark:to-olive-900"></div>
+            <div className="absolute left-0 right-0 h-10 -top-10 bg-amber-50 dark:bg-olive-800 rounded-t-2xl z-0"></div>
           )}
           <h3 className="font-semibold font-heading uppercase text-xl italic text-amber-700 dark:text-amber-300 text-center">
             {title}

@@ -1,10 +1,11 @@
 import { Button } from '@/components/ui/button'
 import { ChevronUp } from 'lucide-react'
-import type { FC } from 'react'
+import type { FC, ReactNode } from 'react'
 
 export const BackToTop: FC<{
   anchor: string
-}> = ({ anchor }) => {
+  icon?: ReactNode
+}> = ({ anchor, icon }) => {
   return (
     <Button
       variant="outline"
@@ -13,7 +14,7 @@ export const BackToTop: FC<{
       nativeButton={false}
       render={(props) => <a href={anchor} {...props} />}
     >
-      <ChevronUp className="w-6 h-6" />
+      {icon ?? <ChevronUp className="w-6 h-6" />}
     </Button>
   )
 }

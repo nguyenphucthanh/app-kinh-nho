@@ -3,6 +3,7 @@ import { PrayerCard } from '#/components/shared/prayer-card'
 import { Scroller } from '#/components/shared/scroller'
 import { Prayers } from '#/prayers'
 import { createFileRoute } from '@tanstack/react-router'
+import { ListIcon } from 'lucide-react'
 import Markdown from 'react-markdown'
 
 export const Route = createFileRoute('/prayers')({
@@ -12,6 +13,19 @@ export const Route = createFileRoute('/prayers')({
 function RouteComponent() {
   return (
     <Scroller>
+      {Prayers.map((prayer) => (
+        <PrayerCard
+          id={prayer.title}
+          key={prayer.title}
+          title={prayer.title}
+          className="snap-start"
+          backgroundImage={
+            prayer.background ? `/backgrounds/${prayer.background}` : undefined
+          }
+        >
+          <Markdown>{prayer.content}</Markdown>
+        </PrayerCard>
+      ))}
       <PrayerCard id="muc-luc" title="Mục Lục" className="snap-start">
         <ol className="flex flex-col">
           {Prayers.map((prayer) => (
@@ -26,20 +40,7 @@ function RouteComponent() {
           ))}
         </ol>
       </PrayerCard>
-      {Prayers.map((prayer) => (
-        <PrayerCard
-          id={prayer.title}
-          key={prayer.title}
-          title={prayer.title}
-          className="snap-start"
-          backgroundImage={
-            prayer.background ? `/backgrounds/${prayer.background}` : undefined
-          }
-        >
-          <Markdown>{prayer.content}</Markdown>
-        </PrayerCard>
-      ))}
-      <BackToTop anchor="#muc-luc" />
+      <BackToTop anchor="#muc-luc" icon={<ListIcon className="size-6" />} />
     </Scroller>
   )
 }

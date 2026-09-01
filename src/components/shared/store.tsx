@@ -2,6 +2,8 @@ import { createStore } from '@tanstack/react-store'
 import { useEffect, useState } from 'react'
 import type { FC, PropsWithChildren } from 'react'
 
+import { Spinner } from '../ui/spinner'
+
 const STORAGE_KEY = 'app_kinh_nho_state'
 
 // 1. Define your initial/default state
@@ -44,9 +46,14 @@ export const StoreProvider: FC<PropsWithChildren> = ({ children }) => {
     setIsHydrated(true)
   }, [])
 
-  if (!isHydrated) {
-    return null // or a loading spinner, or a placeholder
-  }
-
-  return <>{children}</>
+  return (
+    <div className="relative">
+      {!isHydrated && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-background/50 backdrop-blur-sm">
+          <Spinner />
+        </div>
+      )}
+      {children}
+    </div>
+  )
 }

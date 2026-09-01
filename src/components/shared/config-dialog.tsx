@@ -20,7 +20,6 @@ import { useSelector } from '@tanstack/react-store'
 import { MoonIcon, SettingsIcon, SunIcon, SunMoonIcon } from 'lucide-react'
 import type { FC } from 'react'
 
-import { Toggle } from '../ui/toggle'
 import { store } from './store'
 
 export const ConfigDialog: FC = () => {
@@ -41,8 +40,17 @@ export const ConfigDialog: FC = () => {
 
   return (
     <Dialog>
-      <DialogTrigger render={(props) => <Button variant="ghost" {...props} />}>
-        <SettingsIcon className="size-6" />
+      <DialogTrigger
+        render={(props) => (
+          <Button
+            variant="outline"
+            {...props}
+            size="icon-lg"
+            className="opacity-70"
+          />
+        )}
+      >
+        <SettingsIcon />
       </DialogTrigger>
       <DialogContent>
         <DialogHeader>

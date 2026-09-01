@@ -24,14 +24,15 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground relative">
-      <header className="fixed top-0 left-0 w-full z-10 py-2 p-4 flex flex-row justify-end bg-background/50 backdrop-blur">
+      <header className="fixed top-0 left-0 w-full z-10 py-2 p-4 flex flex-row justify-end gap-2">
         <Button
           nativeButton={false}
-          variant="ghost"
-
+          variant="outline"
+          className="opacity-70"
+          size="lg"
           render={(props) => (
             <Link to="/external-links" {...props}>
-              <LinkIcon className="size-6" />
+              <LinkIcon />
               Các liên kết
             </Link>
           )}
@@ -46,7 +47,7 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
           onValueChange={onChangeTab}
           className="grow items-stretch min-h-fit"
         >
-          <TabsList className="min-h-16.5 h-fit rounded-xl shadow-lg w-full *:data-[slot=tabs-trigger]:flex *:data-[slot=tabs-trigger]:flex-col *:data-[slot=tabs-trigger]:items-center *:data-[slot=tabs-trigger]:justify-center *:data-[slot=tabs-trigger]:gap-1 *:data-[slot=tabs-trigger]:rounded-lg *:data-[slot=tabs-trigger]:h-fit *:data-active:shadow-lg *:data-active:text-amber-700 dark:*:data-active:text-amber-400">
+          <TabsList className="min-h-16.5 h-fit rounded-xl shadow-lg w-full *:data-[slot=tabs-trigger]:flex *:data-[slot=tabs-trigger]:flex-col *:data-[slot=tabs-trigger]:items-center *:data-[slot=tabs-trigger]:justify-center *:data-[slot=tabs-trigger]:gap-1 *:data-[slot=tabs-trigger]:rounded-lg *:data-[slot=tabs-trigger]:h-fit *:data-active:shadow-lg *:data-active:text-amber-700 dark:*:data-active:text-amber-400 bg-olive-100 dark:bg-olive-700">
             <TabsTrigger value="/" className="text-xs">
               <BookOpen className="size-6" />
               Kinh
