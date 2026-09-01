@@ -25,8 +25,8 @@ export const PrayerCard: FC<
       >
         <div
           className={cn(
-            'bg-amber-50 dark:bg-olive-800 flex flex-col items-stretch gap-4 p-8 pt-12 pb-[30dvh] relative',
-            backgroundImage ? 'mt-[40vh] min-h-[70dvh]' : 'min-h-dvh pt-20',
+            'bg-amber-50 dark:bg-olive-800 flex flex-col items-stretch gap-4 p-8 pb-[30dvh] relative',
+            backgroundImage ? 'mt-[40vh] min-h-[70dvh] pt-4' : 'min-h-dvh pt-20',
           )}
         >
           {backgroundImage && (
