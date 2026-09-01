@@ -45,7 +45,7 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
           defaultValue={pathname || '/'}
           value={pathname || '/'}
           onValueChange={onChangeTab}
-          className="grow items-stretch min-h-fit"
+          className="grow md:grow-0 items-stretch min-h-fit"
         >
           <TabsList className="min-h-16.5 h-fit rounded-xl shadow-lg w-full *:data-[slot=tabs-trigger]:flex *:data-[slot=tabs-trigger]:flex-col *:data-[slot=tabs-trigger]:items-center *:data-[slot=tabs-trigger]:justify-center *:data-[slot=tabs-trigger]:gap-1 *:data-[slot=tabs-trigger]:rounded-lg *:data-[slot=tabs-trigger]:h-fit *:data-active:shadow-lg *:data-active:text-amber-700 dark:*:data-active:text-amber-400 bg-olive-100 dark:bg-olive-700">
             <TabsTrigger value="/" className="text-xs">

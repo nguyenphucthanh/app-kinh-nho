@@ -9,7 +9,7 @@ export const BackToTop: FC<{
   return (
     <Button
       variant="outline"
-      className="fixed bottom-28 right-4 shadow opacity-70 backdrop-blur-md"
+      className="fixed z-20 md:bottom-4 bottom-28 right-4 shadow opacity-70 backdrop-blur-md"
       size="icon-lg"
       nativeButton={false}
       render={(props) => <a href={anchor} {...props} />}
