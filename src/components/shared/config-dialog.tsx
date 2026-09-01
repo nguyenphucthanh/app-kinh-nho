@@ -46,7 +46,7 @@ export const ConfigDialog: FC = () => {
             variant="outline"
             {...props}
             size="icon-lg"
-            className="opacity-70"
+            className="opacity-70 backdrop-blur-lg"
           />
         )}
       >

@@ -28,7 +28,7 @@ export const Layout: FC<PropsWithChildren> = ({ children }) => {
         <Button
           nativeButton={false}
           variant="outline"
-          className="opacity-70"
+          className="opacity-70 backdrop-blur-lg"
           size="lg"
           render={(props) => (
             <Link to="/external-links" {...props}>

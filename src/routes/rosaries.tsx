@@ -36,14 +36,14 @@ function RouteComponent() {
         title={'Hướng Dẫn Lần Chuỗi Kinh Mân Côi'}
         className="snap-start"
       >
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
           {Rosaries.map((prayer) => (
             <Button
               nativeButton={false}
               variant="outline"
               size="lg"
               render={(props) => <a href={`#${prayer.title}`} {...props} />}
-              className="mix-blend-multiply bg-cover bg-center aspect-3/4 text-shadow-xs h-auto text-white! font-black px-8 text-center text-xl whitespace-pre-wrap relative overflow-hidden"
+              className="bg-cover bg-center aspect-3/4 text-shadow-xs h-auto text-white! font-black px-8 text-center text-xl whitespace-pre-wrap relative overflow-hidden"
               style={{
                 backgroundImage: prayer.background
                   ? `url(/backgrounds/${prayer.background})`
