@@ -1,6 +1,6 @@
 import { Layout } from '#/components/shared/layout'
 import { StoreProvider, store } from '#/components/shared/store'
-import { Toaster } from '#/components/ui/toast'
+import { Toaster, toast } from '#/components/ui/toast'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { TanStackDevtools } from '@tanstack/react-devtools'
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
@@ -98,9 +98,34 @@ function RootDocument({ children }: { children: ReactNode }) {
   }, [resolvedTheme])
 
   useEffect(() => {
+    // 1. Detect when Service Worker precaching is complete (Offline ready)
     import('virtual:pwa-register').then(({ registerSW }) => {
-      registerSW({ immediate: true })
+      registerSW({
+        immediate: true,
+        onOfflineReady() {
+          toast.add({
+            title: 'Sẵn sàng dùng ngoại tuyến',
+            description:
+              'Ứng dụng đã lưu dữ liệu và có thể sử dụng khi không có mạng.',
+            type: 'success',
+          })
+        },
+      })
     })
+
+    // 2. Detect when user installs PWA on desktop or mobile device
+    const handleAppInstalled = () => {
+      toast.add({
+        title: 'Cài đặt thành công',
+        description: 'Ứng dụng đã được cài đặt vào thiết bị của bạn.',
+        type: 'success',
+      })
+    }
+
+    window.addEventListener('appinstalled', handleAppInstalled)
+    return () => {
+      window.removeEventListener('appinstalled', handleAppInstalled)
+    }
   }, [])
 
   return (
