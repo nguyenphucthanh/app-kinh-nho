@@ -34,7 +34,7 @@ export const Route = createRootRoute({
       },
       {
         name: 'og:image',
-        content: '/backgrounds/holy-spirit-1.jpg',
+        content: '/backgrounds/og-web.jpg',
       }
     ],
     links: [

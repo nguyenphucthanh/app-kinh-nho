@@ -34,7 +34,7 @@ const config = defineConfig({
         'favicon-16x16.png',
         'favicon-32x32.png',
         'apple-touch-icon.png',
-        'backgrounds/*.{jpg,jpeg,png}',
+        'backgrounds/*.{jpg,jpeg,png,svg}',
       ],
       manifest: {
         name: 'App Kinh Nhỏ',
