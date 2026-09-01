@@ -25,9 +25,17 @@ export const Route = createRootRoute({
         title: 'App Kinh Nhỏ',
       },
       {
+        name: 'description',
+        content: 'Cùng nhau đọc kinh cầu nguyện mỗi ngày',
+      },
+      {
         name: 'theme-color',
         content: '#ffffff',
       },
+      {
+        name: 'og:image',
+        content: '/backgrounds/holy-spirit-1.jpg',
+      }
     ],
     links: [
       {
